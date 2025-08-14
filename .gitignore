@@ -1,0 +1,49 @@
+# Compiled binary files
+*.bin
+*.elf
+*.hex
+
+# Object files
+*.o
+*.obj
+
+# Linker output
+*.a
+*.lds
+
+# SPIFFS/FATFS images
+*.spiffs
+*.flash
+
+# Precompiled headers
+*.pch
+
+# Libraries
+*.lib
+*.dll
+*.so
+
+# Debugging files
+*.dbg
+
+# IDE specific files
+.vscode/
+.cproject
+.project
+.settings/
+*.mk
+*.cbp
+
+# Build artifacts
+build/
+dist/
+
+# Log files
+*.log
+
+# Python cache
+__pycache__/
+*.pyc
+
+# PlatformIO build directories
+.pio/
